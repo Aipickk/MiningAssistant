@@ -4,7 +4,7 @@
 ## Notes: Shows where to mine from 1 to 300, which veins give points at your skill, what each vein gives and where to find it, the veins of your zone, smelting, your pick and the best mining gear, and the color of a vein in its tooltip.
 ## Notes-frFR: Affiche où miner de 1 à 300, quels filons donnent des points à ta compétence, ce que donne chaque filon et où le trouver, les filons de ta zone, la fonte, ta pioche et le meilleur équipement de minage, et la couleur d'un filon dans son infobulle.
 ## Author: Aipickk
-## Version: 1.1.1
+## Version: 1.1.2
 ## Category: Professions
 ## Category-frFR: Métiers
 ## IconTexture: Interface\AddOns\MiningAssistant\Media\Logo
