@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0
+
+- New look, "Mine Gallery": dark rock lit by a lantern, with a timber border, so the window can be recognised at a glance.
+- New fonts: Alegreya SC for titles and Inter for text (SIL Open Font License, in Media\Fonts). If the game can't load them, it keeps its own font.
+
 ## 1.0.0
 
 - First version: route from 1 to 300 with the veins that give points at your skill and their color, and the smelting alternative up to 185.
@@ -14,6 +19,11 @@
 ---
 
 # Journal des modifications
+
+## 1.1.0
+
+- Nouvelle apparence, « Galerie de mine » : roche sombre éclairée par une lanterne, avec une bordure en bois de mine, pour reconnaître la fenêtre au premier coup d'œil.
+- Nouvelles polices : Alegreya SC pour les titres et Inter pour le texte (licence SIL Open Font License, dans Media\Fonts). Si le jeu ne peut pas les charger, il garde sa propre police.
 
 ## 1.0.0
 

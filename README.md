@@ -44,6 +44,10 @@
 
 MIT. Made by Aipickk.
 
+## Fonts
+
+The window uses Alegreya SC and Inter, under the SIL Open Font License (license files in Media/Fonts).
+
 ---
 
 # Assistant Minage
@@ -91,3 +95,7 @@ MIT. Made by Aipickk.
 ## Licence
 
 MIT. Fait par Aipickk.
+
+## Polices
+
+La fenêtre utilise Alegreya SC et Inter, sous licence SIL Open Font License (fichiers de licence dans Media/Fonts).
