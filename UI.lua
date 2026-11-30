@@ -311,6 +311,11 @@ local function BuildShell()
     ui.skillBar:SetWidth(INNER)
     ui.skillText = Text(ui.skillBar, "GameFontHighlightSmall", C.text)
     ui.skillText:SetPoint("CENTER")
+    -- Outlined, so it stays readable over the filled part of the bar.
+    local skillFont, skillSize = ui.skillText:GetFont()
+    if skillFont then
+        ui.skillText:SetFont(skillFont, skillSize, "OUTLINE")
+    end
 
     -- Rank banner (shown only when a new rank can be trained)
     ui.banner = Box(frame, C.banner, C.skillBar)
@@ -756,7 +761,8 @@ local function RefreshVeinsPage(effective)
         local color = ns.VeinColor(vein, effective)
         entries[#entries + 1] = {
             item = vein.ore, name = ns.VeinName(vein), lines = lines,
-            right = ns.ColorWord(color), rightColor = C.text,
+            -- No color word while Mining isn't learned.
+            right = (effective and effective > 0) and ns.ColorWord(color) or "", rightColor = C.text,
         }
     end
     FillMaterialList(ui.veinsList, entries)
@@ -800,7 +806,7 @@ local function BuildZonePage()
     ui.zoneDrop = drop
 
     -- The list itself, above everything else in the window.
-    local menu = Box(page, C.header, C.border)
+    local menu = Box(page, C.menu or C.bg, C.border) -- opaque: the list covers the page
     menu:SetFrameStrata("DIALOG")
     menu:SetPoint("TOPLEFT", drop, "BOTTOMLEFT", 0, -2)
     menu:SetWidth(width - 70)
@@ -933,7 +939,8 @@ local function RefreshZonePage(effective)
             end
             entries[#entries + 1] = {
                 item = vein.ore, name = name, lines = lines,
-                right = ns.ColorWord(color), rightColor = C.text,
+                -- No color word while Mining isn't learned.
+            right = (effective and effective > 0) and ns.ColorWord(color) or "", rightColor = C.text,
             }
         end
     end

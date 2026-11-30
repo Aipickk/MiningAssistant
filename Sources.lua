@@ -8,6 +8,27 @@ local _, ns = ...
 
 ns.SOURCES = ns.SOURCES or {}
 
+-- Some zone names come from the game as "Name (English name)", or in
+-- English on a French client: keep the player's language only.
+local ZONE_FIX = {
+    frFR = { ["Thunder Bluff"] = "Les Pitons-du-Tonnerre" },
+}
+
+function ns.CleanZoneName(name)
+    if type(name) ~= "string" then
+        return name
+    end
+    local locale = GetLocale and GetLocale() or "enUS"
+    if locale ~= "enUS" and locale ~= "enGB" then
+        local base, inner = name:match("^(.-)%s*%(([%a%s'%-]+)%)$")
+        if base and base ~= "" and inner and not inner:find("[\128-\255]") then
+            name = base
+        end
+    end
+    local fix = ZONE_FIX[locale]
+    return fix and fix[name] or name
+end
+
 function ns.ZoneName(areaID)
     if not areaID or areaID <= 0 then
         return nil
@@ -16,7 +37,7 @@ function ns.ZoneName(areaID)
     if type(info) == "table" then
         info = info.name
     end
-    return info
+    return ns.CleanZoneName(info)
 end
 
 local function Faction()
