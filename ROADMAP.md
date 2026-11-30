@@ -3,7 +3,7 @@
 Ideas for future updates. Tick a box when it ships, and add new ideas at the bottom.
 
 - [x] 1.0.0: route 1-300 with vein colors, smelting alternative, veins and zones, gear and where to get it, vein tooltips, rank reminders, minimap button, settings page.
-- [ ] Test version 1.0.0 in game.
+- [x] Test version 1.0.0 in game.
 - [ ] Update the route whenever Wowhead's Mining guide changes (it stops at 225 for now).
 - [ ] Add the Legionite Bar and other new Forever bars when Wowhead knows how to get them.
 
@@ -14,6 +14,6 @@ Ideas for future updates. Tick a box when it ships, and add new ideas at the bot
 Idées pour les prochaines mises à jour. Coche une case quand c'est sorti, et ajoute les nouvelles idées en bas.
 
 - [x] 1.0.0 : route 1-300 avec la couleur des filons, alternative par la fonte, filons et zones, équipement et où le trouver, infobulles des filons, rappel des rangs, bouton de la minicarte, page de réglages.
-- [ ] Tester la version 1.0.0 en jeu.
+- [x] Tester la version 1.0.0 en jeu.
 - [ ] Mettre la route à jour quand le guide Wowhead du Minage change (il s'arrête à 225 pour l'instant).
 - [ ] Ajouter la Barre de légionite et les autres nouvelles barres de Forever quand Wowhead saura comment les obtenir.
