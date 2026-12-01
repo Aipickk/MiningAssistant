@@ -69,7 +69,15 @@ local function ZoneList(zones, max)
     return table.concat(names, ", ")
 end
 
+-- Name of a vendor, trainer, monster, quest or container in the player's
+-- language (Locales/NamesFR.lua on a French client), English otherwise.
+function ns.LocName(name)
+    local names = ns.NAMES_FR
+    return (names and name and names[name]) or name
+end
+
 local function WithDetails(name, details)
+    name = ns.LocName(name)
     local list = {}
     for _, d in ipairs(details) do
         if d and d ~= "" then

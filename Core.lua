@@ -298,7 +298,8 @@ function ns.TrainerText(max, junior)
     for _, t in ipairs(ns.TRAINERS) do
         if SideOK(t[3]) and (junior or not t[4]) and #parts < (max or 3) then
             local zone = ns.ZoneName(t[2])
-            parts[#parts + 1] = zone and string.format("%s (%s)", t[1], zone) or t[1]
+            local name = ns.LocName(t[1])
+            parts[#parts + 1] = zone and string.format("%s (%s)", name, zone) or name
         end
     end
     return table.concat(parts, ns.L["OR"])
