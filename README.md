@@ -16,6 +16,8 @@
 - **Vein tooltips**: hover a vein to see its color for you (orange, yellow, green, gray, or too high) and what it gives. You can turn this off in the settings.
 - Opens next to the profession window when you open Mining (smelting), and closes when you switch to another profession or close it. Once you have moved the window, it always reopens where you left it. You can turn this off in the settings.
 - Item and zone names come from the game, so they appear in your client's language. Vein names are in English or French. The interface is in English and French.
+- **Your veins on the maps**: every vein you mine is saved where you mined it. Open the world map to see them as icons, with a border in their color for your skill; hover one to see how many times you mined it there and when. The veins around you also show on the minimap. Veins are recognised by their game object, so it works in every language, and nothing is saved in dungeons.
+- **Rank cap warning**: when your skill reaches the top of its rank (75, 150 or 225), a message tells you which rank to train and where, because the next veins won't raise your skill.
 
 ## Commands
 
@@ -26,12 +28,14 @@
 - `/mine tooltip` or `/minage infobulle`: turn the vein tooltips on or off
 - `/mine reset`: move the window back to its default position
 - `/mine minimap` or `/minage minicarte`: show or hide the minimap button
+- `/mine map` or `/minage carte`: show or hide the veins you mined on the world map and the minimap
+- `/mine clear` or `/minage effacer`: erase the veins saved on the maps
 - `/mine help` or `/minage aide`: list the commands
 
 ## Minimap button and settings
 
 - A button sits around the minimap: left click opens or closes the window, right click opens the settings, and you can drag it around the minimap.
-- Mining Assistant has its own page in the game menu: Options > AddOns > Mining Assistant. It has a checkbox for the minimap button, one for opening the window automatically and one for the vein tooltips.
+- Mining Assistant has its own page in the game menu: Options > AddOns > Mining Assistant. It has a checkbox for the minimap button, one for opening the window automatically, one for the vein tooltips, one each for the veins on the world map and on the minimap, and one for the rank cap warning.
 
 ## Notes
 
@@ -72,6 +76,8 @@ The window uses Alegreya SC and Inter, under the SIL Open Font License (license 
 - **Infobulles des filons** : passe la souris sur un filon pour voir sa couleur pour toi (orange, jaune, vert, gris ou trop haut) et ce qu'il donne. Tu peux le désactiver dans les réglages.
 - S'ouvre à côté de la fenêtre de métier quand tu ouvres le Minage (la fonte), et se ferme quand tu passes à un autre métier ou que tu la fermes. Une fois que tu as déplacé la fenêtre, elle se rouvre toujours là où tu l'as laissée. Tu peux le désactiver dans les réglages.
 - Les noms des objets et des zones viennent du jeu, dans la langue de ton client. Les noms des filons sont en français ou en anglais. L'interface est en français et en anglais.
+- **Tes filons sur les cartes** : chaque filon que tu mines est enregistré à l'endroit où tu l'as miné. Ouvre la carte du monde pour les voir sous forme d'icônes, avec un bord de leur couleur pour ta compétence ; passe la souris sur l'un d'eux pour voir combien de fois tu l'as miné là et quand. Les filons autour de toi s'affichent aussi sur la minicarte. Les filons sont reconnus par leur objet de jeu, donc ça marche dans toutes les langues, et rien n'est enregistré dans les donjons.
+- **Alerte de plafond** : quand ta compétence atteint le maximum de son rang (75, 150 ou 225), un message te dit quel rang apprendre et où, car les filons suivants ne la feront plus monter.
 
 ## Commandes
 
@@ -82,12 +88,14 @@ The window uses Alegreya SC and Inter, under the SIL Open Font License (license 
 - `/minage infobulle` ou `/mine tooltip` : activer ou désactiver les infobulles des filons
 - `/minage reset` : replacer la fenêtre à sa position de départ
 - `/minage minicarte` ou `/mine minimap` : afficher ou cacher le bouton de la minicarte
+- `/minage carte` ou `/mine map` : afficher ou cacher les filons minés sur la carte du monde et la minicarte
+- `/minage effacer` ou `/mine clear` : effacer les filons enregistrés sur les cartes
 - `/minage aide` ou `/mine help` : lister les commandes
 
 ## Bouton de la minicarte et réglages
 
 - Un bouton se trouve autour de la minicarte : clic gauche pour ouvrir ou fermer la fenêtre, clic droit pour les réglages, et tu peux le faire glisser autour de la minicarte.
-- Assistant Minage a sa page dans le menu du jeu : Options > AddOns > Assistant Minage. Elle contient une case pour le bouton de la minicarte, une pour l'ouverture automatique et une pour les infobulles des filons.
+- Assistant Minage a sa page dans le menu du jeu : Options > AddOns > Assistant Minage. Elle contient une case pour le bouton de la minicarte, une pour l'ouverture automatique, une pour les infobulles des filons, une pour les filons sur la carte du monde, une pour ceux de la minicarte et une pour l'alerte de plafond.
 
 ## Remarques
 

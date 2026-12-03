@@ -18,6 +18,9 @@ ns.OPTIONS = {
     checks = {
         { "AUTO_OPEN", function() return ns.db.autoOpen end, function(v) ns.db.autoOpen = v end },
         { "TOOLTIP_OPTION", function() return ns.db.tooltip end, function(v) ns.db.tooltip = v end },
+        { "OPT_NODES_MAP", function() return ns.db.nodesMap ~= false end, function(v) ns.SetNodeOption("nodesMap", v) end },
+        { "OPT_NODES_MINIMAP", function() return ns.db.nodesMinimap ~= false end, function(v) ns.SetNodeOption("nodesMinimap", v) end },
+        { "OPT_CAP_ALERT", function() return ns.db.capAlert ~= false end, function(v) ns.db.capAlert = v end },
     },
 }
 local QUESTION = "Interface\\Icons\\INV_Misc_QuestionMark"

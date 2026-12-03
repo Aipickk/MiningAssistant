@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0
+
+- Your veins on the maps: every vein you mine is saved where you mined it and shown on the world map and around the minimap, with its ore icon and a border in its color for your skill. Hover an icon to see how many times you mined it there and when. Works in every language; nothing is saved in dungeons.
+- Rank cap warning: when your skill reaches the top of its rank, a message, a sound and a line on screen tell you which rank to train and where.
+- New settings for both, and new commands: /mine map, /mine clear.
+
 ## 1.1.3
 
 - French client: the names of vendors, trainers, monsters, quests and containers are now in French ("Kurm Sabot-de-Pierre", "Golorn Barbe-de-givre"). Names WoW Forever added since Classic stay in English for now.
