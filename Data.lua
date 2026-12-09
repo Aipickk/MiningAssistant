@@ -9,7 +9,7 @@ end
 ns.N = N
 
 -- Leveling route from 1 to 300 by mining. Steps 1 to 225 follow Wowhead's
--- Mining guide for WoW Forever (updated 21 November 2026); the zones from
+-- Mining guide for WoW Forever (updated 8 December 2026); the zones from
 -- 225 to 300 come from the number of veins on Wowhead's maps.
 --   min, max : skill range of the step
 --   zones    : area IDs where to mine, by faction (A, H) and for everyone (N)
@@ -101,7 +101,7 @@ ns.TRAINERS = {
 --   gear    : gives a Mining bonus when equipped (slot: back or head)
 --   enchant : formula of a gloves enchantment (Enchanting skill in "enchanting")
 --   other   : useful item without a Mining bonus
---   camp    : blueprint of a camp object (Mining skill in "min")
+--   camp    : camp object of Forever, or its blueprint (Mining skill in "min")
 ns.MINE_ITEMS = {
     { item = 2901,   kind = "tool",    boost = 0, level = 1 },                       -- Mining Pick
     { item = 5444,   kind = "gear",    boost = 2, level = 17, slot = "back" },       -- Miner's Cape
@@ -112,6 +112,7 @@ ns.MINE_ITEMS = {
     { item = 5199,   kind = "other",   level = 16, note = "NOTE_SMELTING_PANTS" },   -- Smelting Pants
     { item = 872,    kind = "other",   level = 18, note = "NOTE_ROCKSLICER" },       -- Rockslicer
     { item = 247840, kind = "other",   level = 1,  note = "NOTE_DUMMIES" },          -- Mining for Dummies
+    { item = 279960, kind = "camp",    min = 20 },                                  -- Lodestone
     { item = 273097, kind = "camp",    min = 140 },                                 -- Blueprint: Rock Garden
     { item = 273122, kind = "camp",    min = 300 },                                 -- Blueprint: Molten Foundry
 }

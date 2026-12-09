@@ -40,6 +40,10 @@ local data = {
     [872] = { drops = { { "Rhahk'Zor", { 1581 }, "19" } } },
     -- Mining for Dummies: reward of an early quest in each starting zone.
     [247840] = { note = "FROM_STARTING_QUEST" },
+    -- Lodestone (Mining 20): taught by every Mining trainer except the
+    -- junior ones, and by the quest Camping 101: Mining of each starting
+    -- zone (Wowhead, 9 December 2026).
+    [279960] = { note = "FROM_TRAINER" },
     -- Blueprint: Rock Garden (Mining 140), 6.5%.
     [273097] = { drops = { { N("Relic Guardian", "Gardien des reliques"), { 16732 }, "" } } },
     -- Blueprint: Molten Foundry (Mining 300).

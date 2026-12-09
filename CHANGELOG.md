@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1
+
+- Gear tab: new Lodestone (Mining 20), the Mining camp object of Forever, taught by Mining trainers (not the junior ones) or by the quest Camping 101: Mining of your starting zone.
+
 ## 1.2.0
 
 - Your veins on the maps: every vein you mine is saved where you mined it and shown on the world map and around the minimap, with its ore icon and a border in its color for your skill. Hover an icon to see how many times you mined it there and when. Works in every language; nothing is saved in dungeons.
@@ -46,6 +50,10 @@
 ---
 
 # Journal des modifications
+
+## 1.2.1
+
+- Onglet Équipement : nouvelle Magnétite (Minage 20), l'objet de camp du Minage de Forever, apprise chez les maîtres de Minage (pas les apprentis) ou par la quête Introduction au camping : le minage de ta zone de départ.
 
 ## 1.1.2
 

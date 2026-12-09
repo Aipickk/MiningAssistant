@@ -39,6 +39,7 @@ L["NOTE_ROCKSLICER"] = "mine les filons de cuivre, d'étain, d'argent et de fer 
 L["NOTE_DUMMIES"] = "apprend le Minage, +2 en compétence (jusqu'à 15)"
 L["MADE_BY_GOBLIN"] = "Fabriqué par les ingénieurs gobelins (Ingénierie 205)"
 L["FROM_STARTING_QUEST"] = "Récompense d'une des premières quêtes de chaque zone de départ"
+L["FROM_TRAINER"] = "Appris chez les maîtres de Minage (pas les apprentis), ou par la quête Introduction au camping : le minage de ta zone de départ"
 L["TRAINERS"] = "Maîtres de Minage : %s"
 L["RANK_HINT"] = "Apprends le rang %s chez un maître de Minage : ta compétence pourra monter jusqu'à %d."
 L["RANK_APPRENTICE"] = "Apprenti"

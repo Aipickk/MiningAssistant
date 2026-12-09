@@ -38,6 +38,7 @@ L["NOTE_ROCKSLICER"] = "mines copper, tin, silver and iron veins without the Min
 L["NOTE_DUMMIES"] = "teaches Mining, +2 skill (up to 15)"
 L["MADE_BY_GOBLIN"] = "Made by Goblin engineers (Engineering 205)"
 L["FROM_STARTING_QUEST"] = "Reward of an early quest in each starting zone"
+L["FROM_TRAINER"] = "Taught by Mining trainers (not the junior ones), or by the quest Camping 101: Mining of your starting zone"
 L["TRAINERS"] = "Mining trainers: %s"
 L["RANK_HINT"] = "Train %s at a Mining trainer: your skill can go up to %d."
 L["RANK_APPRENTICE"] = "Apprentice"
