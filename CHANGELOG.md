@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.2
+
+- Fix: the first time you opened the window after logging in, some of its texts could stay empty until a /reload. The window's fonts now load as soon as you log in, and its texts are written again once the fonts are ready.
+
 ## 1.2.1
 
 - Gear tab: new Lodestone (Mining 20), the Mining camp object of Forever, taught by Mining trainers (not the junior ones) or by the quest Camping 101: Mining of your starting zone.
